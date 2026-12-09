@@ -1,1 +1,7 @@
-sort(a.rbegin(), a.rend());
+int t;
+    cin >> t;
+
+    while(t--){
+        solution();
+        cout << endl;
+    }
