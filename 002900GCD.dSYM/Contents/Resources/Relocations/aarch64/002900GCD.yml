@@ -1,0 +1,11 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     002900GCD
+relocations:
+  - { offset: 0x2840D, size: 0x8, addend: 0x0, symName: __ZStL8__ioinit, symObjAddr: 0xBE121, symBinAddr: 0x100008000, symSize: 0x0 }
+  - { offset: 0x28CD8, size: 0x8, addend: 0x0, symName: __GLOBAL__sub_I_002900GCD.cpp, symObjAddr: 0x240, symBinAddr: 0x1000008DC, symSize: 0x14 }
+  - { offset: 0x28CF0, size: 0x8, addend: 0x0, symName: __Z41__static_initialization_and_destruction_0v, symObjAddr: 0x204, symBinAddr: 0x1000008A0, symSize: 0x3C }
+  - { offset: 0x28D0F, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x198, symBinAddr: 0x100000838, symSize: 0x68 }
+  - { offset: 0x28D3F, size: 0x8, addend: 0x0, symName: __Z8solutionv, symObjAddr: 0x5C, symBinAddr: 0x1000006FC, symSize: 0x13C }
+  - { offset: 0x28DE9, size: 0x8, addend: 0x0, symName: __Z3gcdxx, symObjAddr: 0x0, symBinAddr: 0x1000006A0, symSize: 0x5C }
+...

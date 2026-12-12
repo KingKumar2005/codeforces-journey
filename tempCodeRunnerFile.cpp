@@ -1,7 +1,4 @@
-int t;
-    cin >> t;
 
-    while(t--){
-        solution();
-        cout << endl;
-    }
+        c = gcd(a, b);
+        if((a + b + c) == n && a != b && b != c && a != c){
+            break;
