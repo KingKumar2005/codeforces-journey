@@ -1,29 +1,27 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-int solution(int A, int B, int k){
-    long long p = pow(A, B);
-    long long r = 0;
-    cout << p << endl;
-    while(k != 0){
-        r = p % 10;
-        k -= 1;
-        p /= 10;
-    }
-    return r;
+using ll = long long;
+using vi = vector<int>;
+using vll = vector<long long>;
+using pii = pair<int, int>;
+
+void solution(){
+    int n;
+    cin >> n;
+    double res = n / 2020;
+    cout << res;
 }
 
 int main(){
-    // int t;
-    // cin >> t;
+    int t;
+    cin >> t;
 
-    // while(t--){
-    //     solution();
-    //     cout << endl;
-    // }
-    int A, B, k;
-    cin >> A >> B >> k;
-    cout << solution(A, B, k);
+    while(t--){
+        solution();
+        cout << endl;
+    }
+    // solution();
 
     return 0;
 }

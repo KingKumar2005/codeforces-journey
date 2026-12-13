@@ -1,4 +1,3 @@
-
-        c = gcd(a, b);
-        if((a + b + c) == n && a != b && b != c && a != c){
-            break;
+if(n < 2020){
+    //     return "NO";
+    // }
